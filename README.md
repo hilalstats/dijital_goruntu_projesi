@@ -46,6 +46,3 @@ Program çalıştığında `cikti/` klasöründe üç dosya oluşur:
 - `tespit_sonucu.png`: Konturları ve numaraları çizilmiş nihai sonuç görseli
 - `sonuclar.csv`: Her nesnenin geometrik ölçümlerini içeren UTF-8 CSV tablosu
 
-## 5. Kendi Fotoğrafınız İçin İpuçları
-- Madeni paraları düz ve zıt renkli bir yüzeye yerleştirin (koyu masa veya beyaz A4 kağıt).
-- Kamerayı mümkün olduğunca dik (kuş bakışı) konumlandırın ve sert gölgeden kaçının.
